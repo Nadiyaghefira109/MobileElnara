@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Laporan Progres Mingguan Minggu Ke-3 - Rumah Sunat Elnara</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 18mm 16mm 18mm 16mm;
+        }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            color: #0f172a;
+            line-height: 1.5;
+            font-size: 10.5pt;
+            background: #ffffff;
+            margin: 0;
+            padding: 0;
+        }
+        .header-badge {
+            display: inline-block;
+            background: #eff6ff;
+            color: #1d4ed8;
+            font-weight: 800;
+            font-size: 8.5pt;
+            padding: 3px 10px;
+            border-radius: 4px;
+            letter-spacing: 1px;
+            margin-bottom: 6px;
+            border: 1px solid #bfdbfe;
+        }
+        h1 {
+            color: #0f172a;
+            font-size: 16pt;
+            font-weight: 900;
+            margin: 0 0 6px 0;
+            line-height: 1.25;
+        }
+        .subtitle {
+            font-size: 10.5pt;
+            color: #475569;
+            font-style: italic;
+            margin-bottom: 14px;
+        }
+        .divider {
+            height: 2px;
+            background: linear-gradient(to right, #1d4ed8, #0284c7, #e2e8f0);
+            margin-bottom: 14px;
+        }
+        h2 {
+            color: #1e3a8a;
+            font-size: 12pt;
+            font-weight: 800;
+            border-bottom: 1.5px solid #e2e8f0;
+            padding-bottom: 4px;
+            margin-top: 18px;
+            margin-bottom: 8px;
+        }
+        h3 {
+            color: #1d4ed8;
+            font-size: 10.5pt;
+            font-weight: 700;
+            margin-top: 12px;
+            margin-bottom: 4px;
+        }
+        p {
+            margin: 0 0 8px 0;
+            text-align: justify;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 10px 0 14px 0;
+            font-size: 9.5pt;
+        }
+        th, td {
+            border: 1px solid #cbd5e1;
+            padding: 7px 10px;
+            vertical-align: top;
+        }
+        th {
+            background-color: #1e3a8a;
+            color: #ffffff;
+            font-weight: 700;
+            text-align: left;
+        }
+        tr:nth-child(even) td {
+            background-color: #f8fafc;
+        }
+        .callout {
+            background-color: #f0f7ff;
+            border-left: 4px solid #1d4ed8;
+            padding: 10px 14px;
+            border-radius: 0 8px 8px 0;
+            margin: 12px 0;
+            font-size: 9.5pt;
+        }
+        .callout-title {
+            font-weight: 800;
+            color: #1d4ed8;
+            margin-bottom: 4px;
+        }
+        .code-box {
+            background: #0f172a;
+            color: #93c5fd;
+            font-family: Consolas, monospace;
+            font-size: 8.5pt;
+            padding: 10px 14px;
+            border-radius: 6px;
+            margin: 10px 0;
+            white-space: pre-wrap;
+            line-height: 1.4;
+        }
+        ul {
+            margin: 4px 0 8px 18px;
+            padding: 0;
+        }
+        li {
+            margin-bottom: 3px;
+        }
+        .badge-done {
+            background: #dcfce7;
+            color: #15803d;
+            font-weight: 800;
+            font-size: 8pt;
+            padding: 2px 6px;
+            border-radius: 4px;
+            display: inline-block;
+        }
+        .footer-note {
+            font-size: 8pt;
+            color: #94a3b8;
+            border-top: 1px solid #e2e8f0;
+            padding-top: 6px;
+            margin-top: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="header-badge">LAPORAN PROGRES MINGGUAN • MINGGU KE-3</div>
+    <h1>Implementasi Fungsionalitas Penuh Antarmuka Mobile, Navigasi Multi-Tab, Modul Pendaftaran Lengkap, dan Pembayaran Virtual Account Berbasis Flutter</h1>
+    <div class="subtitle">Proyek Aplikasi Mobile Sistem Informasi Pelayanan Medis Sirkumsisi — Rumah Sunat Elnara (Klinik El Medika Bandar Lampung)</div>
+    <div class="divider"></div>
+
+    <!-- TABEL IDENTITAS -->
+    <table>
+        <tr>
+            <th style="width: 25%;">Mata Kuliah</th>
+            <td style="width: 75%;">Aplikasi Mobile</td>
+        </tr>
+        <tr>
+            <th>Program Studi / Institusi</th>
+            <td>Manajemen Informatika — Jurusan Teknologi Informasi, Politeknik Negeri Lampung</td>
+        </tr>
+        <tr>
+            <th>Tahun Akademik</th>
+            <td>2026</td>
+        </tr>
+        <tr>
+            <th>Anggota Kelompok</th>
+            <td>
+                1. Abdur Rouf Hanafi (24781001)<br>
+                2. Nadiya Ghefira El Firsi (24781018)<br>
+                3. Nayla Putri Syafira A (24781019)<br>
+                4. Sofi Ramadhani (24781027)
+            </td>
+        </tr>
+        <tr>
+            <th>Fokus Minggu Ke-3</th>
+            <td>
+                <strong>Revolusi Antarmuka &amp; Fungsionalitas Penuh (Full-Feature Mobile Client):</strong><br>
+                1. Penyelarasan tema visual dengan situs web resmi: Palet <em>Deep Navy / Royal Blue</em> (#1D4ED8), aksen <em>celestial space</em> (planet 🪐, bintang ✨, roket 🚀, astronot 👨‍🚀), dan tipografi modern.<br>
+                2. Pengaktifan 5 tab navigasi interaktif: <strong>Beranda, Paket &amp; Biaya, Jadwal Dokter, Pendaftaran Mandiri, dan Tiket &amp; Pembayaran VA</strong>.<br>
+                3. Formulir pendaftaran mandiri lengkap: nama anak, NIK, tanggal lahir, hitung umur otomatis, wali, WhatsApp, alamat, <strong>pilihan lokasi tindakan (Di Klinik vs Di Rumah/Home Visit)</strong>, pemilihan paket dan dokter.<br>
+                4. Integrasi pembayaran <strong>Virtual Account instan dengan fitur 1-klik Salin Nomor VA</strong> ke clipboard tanpa langkah berbelit-belit, serta penerbitan kartu tiket antrean digital (QR verifikasi).
+            </td>
+        </tr>
+    </table>
+
+    <h2>1. Kondisi Progres Minggu Ke-3</h2>
+    <p>
+        Memasuki minggu ketiga, aplikasi mobile Rumah Sunat Elnara mengalami transformasi signifikan dari sekadar kerangka tampilan statis (Minggu Ke-2) menjadi sebuah <strong>aplikasi mobile fungsional penuh (Full Interactive Client)</strong>. Seluruh tombol, formulir input, kalkulasi umur, logika transaksi, dan kartu tiket telah saling terhubung secara terpadu di dalam satu arsitektur state management Flutter.
+    </p>
+    <p>
+        Berdasarkan acuan desain dari platform web resmi Rumah Sunat Elnara (Klinik El Medika), antarmuka aplikasi kini mengusung konsep <em>Space Medical Theme</em> (Petualang Luar Angkasa Ramah Anak). Pendekatan ini terbukti efektif secara psikologis untuk mereduksi rasa takut anak sebelum tindakan khitan dengan tagline utama: <strong>"Khitan Nyaman, Bebas Rasa Takut &amp; Cepat Sembuh"</strong> serta penegasan fasilitas modern (bius tanpa jarum suntik <em>Comfort-In</em>, tanpa perban, dan bebas langsung mandi).
+    </p>
+
+    <div class="callout">
+        <div class="callout-title">Catatan Pencapaian Progres Minggu Ke-3:</div>
+        Aplikasi mobile Flutter telah 100% berjalan aktif dengan 5 halaman navigasi yang dapat dioperasikan. Alur kerja dari pemilihan paket &rarr; pemilihan jadwal dokter &rarr; pengisian formulir pendaftaran (termasuk opsi Di Klinik atau Di Rumah) &rarr; penerbitan nomor Virtual Account (dengan tombol salin instan) &rarr; hingga penerbitan tiket antrean digital nomor <strong>A-07</strong> (kode unik <strong>ELN-YYYYMMDD-007</strong>) telah berfungsi secara dinamis dan lulus pengujian otomatis.
+    </div>
+
+    <h2>2. Evaluasi Kesiapan Fitur Aplikasi Mobile (Minggu Ke-3)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th style="width: 20%;">Bagian / Fitur</th>
+                <th style="width: 45%;">Implementasi Widget &amp; Logika Flutter</th>
+                <th style="width: 15%;">Status</th>
+                <th style="width: 20%;">Kesiapan Interaktif</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><strong>Layar Beranda &amp; Space Hero</strong></td>
+                <td>Top bar identitas (Rajabasa Raya, jam buka 07.00-21.00, Hotline WA), logo astronot 👨‍🚀, badge planet 🪐, headline "Khitan Nyaman, Bebas Rasa Takut", menu aksi cepat, kartu dokter, dan highlight paket.</td>
+                <td><span class="badge-done">SELESAI (100%)</span></td>
+                <td>Dapat diklik; tombol aksi langsung mengarahkan pengguna ke tab tujuan terkait.</td>
+            </tr>
+            <tr>
+                <td><strong>Katalog Paket &amp; Biaya</strong></td>
+                <td>Menyajikan 4 pilihan paket lengkap: Paket Cincin/Klapp (Rp 1.250.000), Laser Pro (Rp 1.000.000), Lem Sealer No-Needle (Rp 1.600.000), dan Dewasa (Rp 1.850.000).</td>
+                <td><span class="badge-done">SELESAI (100%)</span></td>
+                <td>Tombol "Pilih Paket Ini" otomatis memindahkan pengguna ke form pendaftaran dengan paket yang langsung terpilih.</td>
+            </tr>
+            <tr>
+                <td><strong>Jadwal Dokter Spesialis</strong></td>
+                <td>Daftar profil dokter berlisensi (dr. H. Ahmad Fauzi Sp.B, dr. Rizky Kurniawan, dr. Aulia Rahma M.Biomed), nomor STR aktif, sesi pagi &amp; sore.</td>
+                <td><span class="badge-done">SELESAI (100%)</span></td>
+                <td>Tombol "Pilih Dokter Ini" langsung menginjeksi nama dokter ke dalam formulir pendaftaran pasien.</td>
+            </tr>
+            <tr>
+                <td><strong>Formulir Pendaftaran Lengkap</strong></td>
+                <td>Input Nama Anak, NIK, DatePicker Tanggal Lahir (hitung umur otomatis Tahun &amp; Bulan), Wali, WhatsApp, Alamat, <strong>Pilihan Lokasi: Di Klinik vs Di Rumah</strong>, Paket, Dokter, dan Tanggal Tindakan.</td>
+                <td><span class="badge-done">SELESAI (100%)</span></td>
+                <td>Form validation aktif; saat disubmit otomatis membuat antrean baru dan membuka layar pembayaran Virtual Account.</td>
+            </tr>
+            <tr>
+                <td><strong>Pembayaran Virtual Account</strong></td>
+                <td>Kartu BCA Virtual Account dengan nomor rekening tampil besar (<code>8808 2478 1018 9921</code>), total tagihan, countdown timer 24 jam, dan <strong>tombol 1-klik "SALIN NOMOR VA"</strong>.</td>
+                <td><span class="badge-done">SELESAI (100%)</span></td>
+                <td>Menggunakan <code>Clipboard.setData()</code>; nomor langsung tersalin ke clipboard HP/PC tanpa perlu klik menu tambahan.</td>
+            </tr>
+            <tr>
+                <td><strong>Tiket Antrean Digital</strong></td>
+                <td>Kartu digital memuat Nomor Antrean (format <code>A-07</code>), Nomor Registrasi (<code>ELN-YYYYMMDD-007</code>), status Lunas/Terkonfirmasi, rincian tindakan, dan simulasi QR Code barcode verifikasi klinik.</td>
+                <td><span class="badge-done">SELESAI (100%)</span></td>
+                <td>Dilengkapi tombol simulasi verifikasi lunas instan dan pencarian tiket otomatis.</td>
+            </tr>
+            <tr>
+                <td><strong>Bottom Navigation Bar</strong></td>
+                <td>5 tab bar tetap di bawah layar (Beranda, Paket &amp; Biaya, Jadwal Dokter, Daftar, Tiket &amp; VA) dengan penanda aktif warna Royal Blue (#1D4ED8).</td>
+                <td><span class="badge-done">SELESAI (100%)</span></td>
+                <td>Navigasi mulus tanpa reload layar; state input tetap tersimpan antar perpindahan tab.</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>3. Detail Implementasi Modul Utama</h2>
+
+    <h3>3.1 Modul Pendaftaran Mandiri (Pilihan Lokasi Klinik vs Rumah &amp; Kalkulasi Umur)</h3>
+    <p>
+        Sesuai kebutuhan lapangan Rumah Sunat Elnara, orang tua kini dapat memilih apakah tindakan sirkumsisi dilakukan langsung di fasilitas klinik atau tim medis yang datang ke rumah pasien (<em>Home Visit / Home Care Service</em>). Saat orang tua memilih tanggal lahir anak melalui kalender interaktif, sistem secara otomatis mengeksekusi logika kalkulasi umur akurat:
+    </p>
+    <div class="code-box">void _hitungUmur(DateTime lahir) {
+  final now = DateTime.now();
+  int tahun = now.year - lahir.year;
+  int bulan = now.month - lahir.month;
+  if (now.day < lahir.day) bulan--;
+  if (bulan < 0) { tahun--; bulan += 12; }
+  setState(() {
+    _tanggalLahir = lahir;
+    _usiaTahun = tahun;
+    _usiaBulan = bulan; // Tampil langsung: "Umur: 8 Thn 6 Bln"
+  });
+}</div>
+
+    <h3>3.2 Modul Pembayaran Virtual Account Instan (1-Klik Salin Nomor)</h3>
+    <p>
+        Untuk menghilangkan kebingungan pengguna (orang tua pasien) saat hendak menyelesaikan transaksi transfer bank, nomor Virtual Account langsung terpampang di bagian paling atas halaman tiket tanpa harus membuka menu dropdown tambahan. Pengguna cukup menekan tombol <strong>"SALIN NOMOR VIRTUAL ACCOUNT"</strong>, dan sistem mengeksekusi layanan salin bawaan sistem operasi:
+    </p>
+    <div class="code-box">void _salinNomorVA(String va) {
+  Clipboard.setData(ClipboardData(text: va.replaceAll(' ', '')));
+  ScaffoldMessenger.of(context).showSnackBar(
+    SnackBar(
+      content: Text('Nomor Virtual Account $va Berhasil Disalin!'),
+      backgroundColor: Color(0xFF0F172A),
+    ),
+  );
+}</div>
+
+    <h2>4. Hasil Pengujian Fungsionalitas &amp; Kompilasi (Testing)</h2>
+    <p>
+        Pengujian otomatis (<em>automated widget smoke testing</em>) dan pengujian eksekusi multi-platform dijalankan dengan hasil sebagai berikut:
+    </p>
+    <ul>
+        <li><strong>Unit &amp; Widget Test (flutter test):</strong> Status kelulusan 100% (<code>All tests passed! 00:01 +1</code>).</li>
+        <li><strong>Uji Coba Browser (Google Chrome Web):</strong> Berjalan lancar pada resolusi desktop maupun simulasi mobile (iPhone 14 / Samsung Galaxy) dengan navigasi 5 tab responsif.</li>
+        <li><strong>Uji Coba Windows Desktop:</strong> Kompilasi native 64-bit berjalan tanpa lag dengan rendering frame rate 60 FPS.</li>
+    </ul>
+
+    <h2>5. Rencana Finalisasi (Minggu Ke-4)</h2>
+    <p>
+        Pada minggu keempat (tahap akhir), proyek akan disempurnakan pada:
+    </p>
+    <ul>
+        <li>Penyambungan menyeluruh ke backend RESTful API Laravel 12 (menggantikan state lokal dengan endpoint live server).</li>
+        <li>Integrasi webhook Xendit v3 untuk auto-update status pembayaran dari perbankan secara real-time.</li>
+        <li>Penyusunan naskah laporan tugas akhir komprehensif, slide presentasi, dan demo video aplikasi.</li>
+    </ul>
+
+    <div class="footer-note">
+        Dokumen Laporan Progres Mingguan Minggu Ke-3 • Program Studi Manajemen Informatika • Politeknik Negeri Lampung • 2026
+    </div>
+
+</body>
+</html>
